@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Private Drop • Join on Telegram</title>
+    <meta
+      name="description"
+      content="Short exclusive updates are posted first on Telegram. Join now for full access."
+    />
+    <style>
+      :root {
+        --bg: #0b0b10;
+        --bg-soft: #12121a;
+        --text: #f5f5f7;
+        --muted: #b9bbca;
+        --accent: #6b8cff;
+        --accent-2: #9e6bff;
+        --ok: #4cd17d;
+        --line: rgba(255, 255, 255, 0.14);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica,
+          Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        background: radial-gradient(circle at 80% -20%, rgba(107, 140, 255, 0.32), transparent 35%),
+          radial-gradient(circle at 10% 110%, rgba(158, 107, 255, 0.22), transparent 35%), var(--bg);
+        color: var(--text);
+      }
+
+      body {
+        display: grid;
+        place-items: center;
+        padding: 24px;
+      }
+
+      .card {
+        width: min(680px, 100%);
+        border: 1px solid var(--line);
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+        backdrop-filter: blur(8px);
+        border-radius: 24px;
+        padding: clamp(24px, 5vw, 44px);
+        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 8px 14px;
+        color: var(--muted);
+        font-size: 0.82rem;
+      }
+
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 999px;
+        background: var(--ok);
+        box-shadow: 0 0 0 0 rgba(76, 209, 125, 0.6);
+        animation: pulse 1.8s infinite;
+      }
+
+      h1 {
+        font-size: clamp(1.9rem, 5vw, 3rem);
+        line-height: 1.08;
+        letter-spacing: -0.03em;
+        margin: 18px 0 12px;
+      }
+
+      p {
+        color: var(--muted);
+        font-size: clamp(1rem, 2.4vw, 1.15rem);
+        line-height: 1.6;
+        margin: 0;
+      }
+
+      .cta {
+        margin-top: 26px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        border: 0;
+        border-radius: 14px;
+        text-decoration: none;
+        color: #fff;
+        background: linear-gradient(135deg, var(--accent), var(--accent-2));
+        font-weight: 700;
+        font-size: 1.02rem;
+        letter-spacing: 0.01em;
+        width: min(330px, 100%);
+        padding: 16px 22px;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        box-shadow: 0 12px 30px rgba(107, 140, 255, 0.35);
+      }
+
+      .cta:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 18px 40px rgba(107, 140, 255, 0.45);
+      }
+
+      .cta:active {
+        transform: translateY(0);
+      }
+
+      .meta {
+        margin-top: 14px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .meta strong {
+        color: var(--text);
+      }
+
+      .trust {
+        margin-top: 20px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      @keyframes pulse {
+        0% {
+          box-shadow: 0 0 0 0 rgba(76, 209, 125, 0.7);
+        }
+        70% {
+          box-shadow: 0 0 0 8px rgba(76, 209, 125, 0);
+        }
+        100% {
+          box-shadow: 0 0 0 0 rgba(76, 209, 125, 0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="badge"><span class="dot"></span> New drops posted daily</div>
+      <h1>Your full feed moved to Telegram.</h1>
+      <p>
+        Email only gets short previews now. The full uncensored content, early drops, and private updates
+        are posted first in Telegram.
+      </p>
+      <a class="cta" href="https://t.me/your_channel" target="_blank" rel="noopener noreferrer">
+        Open Telegram & Get Full Access
+      </a>
+      <div class="meta">
+        <span><strong>2,100+</strong> already inside</span>
+        <span><strong>Fast</strong> mobile-first format</span>
+        <span><strong>Private</strong> direct updates</span>
+      </div>
+      <p class="trust">If you leave this page, you may miss today’s exclusive drop.</p>
+    </main>
+  </body>
+</html>
